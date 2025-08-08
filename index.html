@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kiruthika S - Resume Website</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    header input[type="search"] {
+      padding: 5px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 30px;
+      background-color: #fff;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+      flex-wrap: wrap;
+      background-color: #eee;
+    }
+
+    .gallery-item {
+      width: 30%;
+      height: 200px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 5px;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .content-section {
+      padding: 30px;
+    }
+
+    .content-block {
+      display: flex;
+      margin-bottom: 30px;
+      align-items: center;
+    }
+
+    .content-block.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .content-block img {
+      width: 40%;
+      border-radius: 10px;
+      margin: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .content-block .text {
+      width: 60%;
+      padding: 20px;
+      font-size: 16px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Responsive Layout */
+    @media (max-width: 768px) {
+      .gallery-item {
+        width: 100%;
+      }
+
+      .content-block, .content-block.reverse {
+        flex-direction: column;
+      }
+
+      .content-block img, .content-block .text {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Kiruthika S - Resume</h1>
+    <input type="search" placeholder="Search...">
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="re1.webp" alt="Resume Banner">
+  </section>
+
+  <!-- Welcome Section -->
+  <section class="welcome">
+    <h2>Welcome to My Resume Website</h2>
+    <p>This site is a digital representation of my resume. Explore to know about my education, skills, and projects.</p>
+  </section>
+
+  <!-- Image Gallery -->
+  <section class="gallery">
+    <div class="gallery-item" style="background-image: url('re5.png');">
+      <div class="caption">Education</div>
+    </div>
+    <div class="gallery-item" style="background-image: url('re3.jpg');">
+      <div class="caption">Skills</div>
+    </div>
+    <div class="gallery-item" style="background-image: url('re6.webp');">
+      <div class="caption">Projects</div>
+    </div>
+  </section>
+
+  <!-- Alternating Content Section -->
+  <section class="content-section">
+    <div class="content-block">
+      <img src="re5.png" alt="Education">
+      <div class="text">I have completed my B.Tech in Computer Science with a focus on web development and software engineering.</div>
+    </div>
+    <div class="content-block reverse">
+      <div class="text">I have skills in HTML, CSS, JavaScript, Python, and Java, with experience in building responsive websites.</div>
+      <img src="re3.jpg" alt="Skills">
+    </div>
+    <div class="content-block">
+      <img src="re6.webp" alt="Projects">
+      <div class="text">Worked on projects like Portfolio website, Student Management System, and IoT-based Soil Monitoring.</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Kiruthika S. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
